@@ -1,11 +1,11 @@
 ## Automated install
 For stable versions:
 ```shell
-wget -O xenite-stable.sh https://github.com/eOS-themes/Xenite/raw/master/setup/xenite-stable.sh && chmod +x xenite-stable.sh && ./xenite-stable.sh
+wget -O xenite-stable.sh https://github.com/eOS-themes/Xenite/raw/master/setup/xenite-stable.sh && chmod +x ./xenite-stable.sh && ./xenite-stable.sh
 ```
 For night versions directly from source:
 ```shell
-wget -O xenite-night.sh https://github.com/eOS-themes/Xenite/raw/master/setup/xenite-night.sh && chmod +x xenite-night.sh && ./xenite-night.sh
+wget -O xenite-night.sh https://github.com/eOS-themes/Xenite/raw/master/setup/xenite-night.sh && chmod +x ./xenite-night.sh && ./xenite-night.sh
 ```
 
 ## Manual install
