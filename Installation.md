@@ -1,7 +1,14 @@
-### [Automated install](https://gist.github.com/vinctux/9f21ccf2e1e6bbacc106)
+## Automated install
+For stable versions:
+```shell
+wget -O xenite-stable.sh https://github.com/eOS-themes/Xenite/raw/master/setup/xenite-stable.sh && chmod +x xenite-stable.sh && ./xenite-stable.sh
+```
+For night versions directly from source:
+```shell
+wget -O xenite-night.sh https://github.com/eOS-themes/Xenite/raw/master/setup/xenite-night.sh && chmod +x xenite-night.sh && ./xenite-night.sh
+```
 
 ## Manual install
-
 #### Dependencies
 * `gtk2-engines-pixbuf` (`sudo apt-get install gtk2-engines-pixbuf`)
 
