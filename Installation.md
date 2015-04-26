@@ -1,6 +1,6 @@
 ## Automated install
 ```shell
-wget -O xenite-stable.sh https://raw.githubusercontent.com/eOS-themes/Xenite/master/setup/install.sh && chmod +x ./xenite-stable.sh && ./xenite-stable.sh
+sudo sh -c "curl https://raw.githubusercontent.com/eOS-themes/Xenite/master/setup/install.sh | bash"
 ```
 
 ## Manual install
