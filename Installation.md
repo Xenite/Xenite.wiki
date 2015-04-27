@@ -1,4 +1,4 @@
-## Automated install
+## Automated install or update
 ```shell
 sudo sh -c "curl https://raw.githubusercontent.com/eOS-themes/Xenite/master/setup/install.sh | bash"
 ```
