@@ -1,15 +1,19 @@
-## Automated install or update
+## Automated install and update
+Just run the following command:
 ```shell
 sudo sh -c "curl https://raw.githubusercontent.com/eOS-themes/Xenite/master/setup/install.sh | bash"
 ```
+In general, there is no need, that you run this command manually to pull new updates from git source. Since the last update, this command will do the following:
+   1. Install Xenite's dependencies
+   2. Pull source code to /usr/share/themes
+   3. Fix plank issue
+   4. Create a CRON job, which schedule to run an update script (`xenite.sh`) automatically ever day
 
 ## Manual install
 #### Dependencies
 * `gtk2-engines-pixbuf` (`sudo apt-get install gtk2-engines-pixbuf`)
 
 ### Getting the source
-This way lead to the latest version from the `git` source.
-
 1. Navigate to `/usr/share/themes` (`cd /usr/share/themes`)
 2. Run this command: `git clone https://github.com/eOS-themes/Xenite.git`
 3. Done! The source will be in `/usr/share/themes/Xenite/`
@@ -18,3 +22,10 @@ This way lead to the latest version from the `git` source.
 1. Navigate to `/usr/share/themes/Xenite/`
 2. Run `git pull origin master`
 3. Done! The updated source will be in `/usr/share/themes/Xenite/`
+
+## Post-Install
+The [Xenite development team](https://github.com/eOS-themes/Xenite/graphs/contributors) recommends you to use Xenite in combination with [GnomeYosemiteIcons](https://github.com/zacpier/GnomeYosemiteIcons) and installed [Numix Circle Icon Theme](https://github.com/numixproject/numix-icon-theme-circle).
+You can simply installed them with the following command:
+```shell
+sudo sh -c "curl https://raw.githubusercontent.com/eOS-themes/Xenite/master/setup/post-install.sh | bash"
+```
