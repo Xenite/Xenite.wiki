@@ -7,7 +7,9 @@ In general, there is no need, that you run this command manually to pull new upd
    1. Install Xenite's dependencies
    2. Pull source code to /usr/share/themes
    3. Fix plank issue
-   4. Create a CRON job, which schedule to run an update script (`xenite.sh`) automatically ever day
+   4. _Create a CRONtab job, which schedule to run an update script (`update.sh`) automatically at every startup_*
+
+`*` - you can opt out in the installation process
 
 ## Manual install
 #### Dependencies
