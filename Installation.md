@@ -1,3 +1,4 @@
+###### _Xenite uses [themeon](https://github.com/vinctux/themeon) setup scripts._
 ## Automated install and update
 Just run the following command:
 ```shell
@@ -7,7 +8,7 @@ In general, there is no need, that you run this command manually to pull new upd
    1. Install Xenite's dependencies
    2. Pull source code to /usr/share/themes
    3. Fix plank issue
-   4. _Create a CRONtab job, which schedule to run an update script (`update.sh`) automatically at every startup_*
+   4. _Create a cron job via crontab, which schedule to run an update script (`update.sh`) automatically at every startup_*
 
 `*` - you can opt out in the installation process
 
@@ -31,3 +32,10 @@ You can simply installed them with the following command:
 ```shell
 sudo sh -c "curl https://raw.githubusercontent.com/eOS-themes/Xenite/master/setup/post-install.sh | bash"
 ```
+
+## Uninstall
+To remove Xenite completely from your computer, simply run the following command:
+```shell
+sudo sh -c "curl https://raw.githubusercontent.com/eOS-themes/Xenite/master/setup/uninstall.sh | bash"
+```
+The only thing, which currently isn't automated by the remove script, is the deletion of crontab entry. To solve this issue, the command/script will power up the crontab editor (`crontab -e`). Search for `@reboot /usr/share/themes/Xenite/setup/update.sh` and delete it.
