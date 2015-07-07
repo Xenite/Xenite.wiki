@@ -1,16 +1,17 @@
 ###### _Xenite uses [themeon](https://github.com/vinctux/themeon) setup scripts._
-## Automated install and update
-Just run the following command:
+#### NOTE: Current setup scripts are full of bugs and must be rewritten - hopefully soon. Please consider using the manual way of installing Xenite.
+## ~~Automated install and update~~ (currently not supported)
+~~Just run the following command:~~
 ```shell
 sudo sh -c "curl https://raw.githubusercontent.com/eOS-themes/Xenite/master/setup/install.sh | bash"
 ```
-In general, there is no need, that you run this command manually to pull new updates from git source. Since the last update, this command will do the following:
-   1. Install Xenite's dependencies
-   2. Pull source code to /usr/share/themes
-   3. Fix plank issue
-   4. _Create a cron job via crontab, which schedule to run an update script (`update.sh`) automatically at every startup_*
+~~In general, there is no need, that you run this command manually to pull new updates from git source. Since the last update, this command will do the following:~~
+   1. ~~Install Xenite's dependencies~~
+   2. ~~Pull source code to `/usr/share/themes`~~
+   3. ~~Fix plank issue~~
+   4. ~~_Create a cron job via crontab, which schedule to run an update script (`update.sh`) automatically at every startup_*~~
 
-`*` - you can opt out in the installation process
+~~`*` - you can opt out in the installation process~~
 
 ## Manual install
 #### Dependencies
